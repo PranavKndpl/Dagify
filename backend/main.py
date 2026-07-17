@@ -8,7 +8,7 @@ app = FastAPI()
 
 origins = [
     "http://localhost:3000",
-    os.environ.get("FRONTEND_URL", "https://your-app-name.vercel.app") 
+    os.environ.get("FRONTEND_URL", "https://dagify-phi.vercel.app/") 
 ]
 
 app.add_middleware(
